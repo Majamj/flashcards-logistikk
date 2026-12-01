@@ -1,0 +1,123 @@
+
+KODP - Kundens ordredekoplingspunkt: Punktet i materialflyten der produksjonen går fra å være prognosestyrt til å være kundordrebasert.
+MTS - Make-to-Stock: Produksjon til lager. Varene produseres på prognose og leveres fra ferdigvarelager.
+MTO - Make-to-Order: Produksjon på ordre. Produksjonen starter når kundeordren mottas.
+ATO - Assemble-to-Order: Montasje på ordre. Komponentene produseres eller kjøpes inn på prognose, mens montasjen starter ved kundeordre.
+ETO - Engineer-to-Order: Utvikling og produksjon på ordre. Innkjøp, produksjon og montasje starter etter kundeordren.
+MRP - Material Requirements Planning: System for å planlegge materialbehov ut fra produksjonsplaner og produktstrukturer.
+Prognosestyring - Planlegging basert på forventet framtidig etterspørsel.
+Ordrestyring - Planlegging og produksjon basert på faktiske kundeordrer.
+Produktstruktur - Oversikt over hvilke deler og komponenter et produkt består av.
+Variantbredde - Hvor mange ulike varianter av et produkt en bedrift tilbyr.
+Ledetid - Tiden fra en bestilling eller aktivitet starter til den er ferdig.
+Omstillingstid - Tiden det tar å gjøre produksjonen klar til å lage et annet produkt.
+Flaskehals - En aktivitet eller ressurs som begrenser kapasiteten i produksjonen.
+Kapasitetsutnyttelse - Hvor stor del av tilgjengelig kapasitet som faktisk brukes.
+
+Omløpslager - Lagerbeholdningen som brukes til å dekke vanlig etterspørsel mellom bestillinger.
+Sikkerhetslager - Ekstra lager som skal beskytte mot usikker etterspørsel eller forsinkelser.
+Varer i transitt - Varer som er under transport mellom to steder.
+Bestillingspunkt - Lagerbeholdningen som utløser en ny bestilling.
+Bestillingskvantum - Mengden varer som bestilles hver gang.
+Lagerholdskostnad - Kostnader knyttet til å ha varer på lager.
+Bestillingskostnad - Kostnader som oppstår hver gang bedriften legger inn en bestilling.
+Servicegrad - Hvor stor andel av etterspørselen bedriften klarer å dekke fra lager.
+Ukurans - Når varer mister verdi eller blir vanskelige å selge fordi de er utdaterte eller ikke lenger etterspurt.
+Lageromløpshastighet - Hvor mange ganger lageret i gjennomsnitt blir omsatt i løpet av en periode.
+Gjennomsnittslager - Gjennomsnittlig mengde varer bedriften har på lager i en periode.
+EOQ - Economic Order Quantity: Den økonomiske bestillingsmengden som balanserer bestillingskostnader og lagerholdskostnader.
+Wilson-formelen - Formel som brukes til å beregne økonomisk bestillingskvantum.
+ABC-analyse - Metode for å dele varer inn etter hvor stor betydning eller verdi de har for bedriften.
+
+Lean - En produksjonsfilosofi som handler om å skape mer verdi for kunden ved å redusere sløsing.
+Toyota Production System (TPS) - Produksjonssystemet som ligger til grunn for mange av prinsippene i Lean.
+Muda - Sløsing: aktiviteter som bruker ressurser uten å skape verdi for kunden.
+Mura - Ujevnhet eller variasjon i arbeidsflyten.
+Muri - Overbelastning av mennesker eller maskiner.
+Just in Time (JIT) - Materialer og produkter skal komme akkurat når de trengs, slik at lager og ventetid reduseres.
+Kanban - Et visuelt signal- og styringssystem som brukes til å regulere produksjon og materialpåfyll.
+Kaizen - Kontinuerlig forbedring gjennom små, jevnlige endringer.
+5S - Metode for å skape en ryddig, oversiktlig og effektiv arbeidsplass.
+Takt-tid - Tiden bedriften har til å produsere én enhet for å møte etterspørselen.
+Jidoka - Å bygge kvalitet inn i prosessen ved å oppdage feil og stoppe produksjonen når noe går galt.
+Pull system - Produksjon settes i gang av faktisk behov fra neste ledd.
+Push system - Produksjon settes i gang basert på planer eller prognoser.
+Verdistrømskartlegging - Kartlegging av aktiviteter og flyt for å finne sløsing og forbedringsmuligheter.
+
+Industri 4.0 - Den fjerde industrielle revolusjonen, der digitale teknologier kobler sammen maskiner, systemer og mennesker.
+ERP - Et system som samler og koordinerer bedriftens sentrale prosesser og informasjon.
+WMS - System for styring og kontroll av lageraktiviteter.
+MES - System for overvåking og styring av produksjonsprosesser.
+APS - System for avansert planlegging og produksjonsplanlegging.
+IoT (Internet of Things) - Fysiske enheter som er koblet til internett og kan samle inn og dele data.
+RFID - Teknologi som bruker radiobølger til å identifisere og spore varer.
+Big Data - Store datamengder som kan analyseres for å finne mønstre og sammenhenger.
+Kunstig intelligens (KI) - Teknologi som kan utføre oppgaver som vanligvis krever menneskelig intelligens.
+Digital tvilling - En digital representasjon av et fysisk system som kan brukes til å overvåke, analysere og teste endringer.
+Automatisering - Bruk av teknologi til å utføre oppgaver med mindre menneskelig innsats.
+AGV (Automated Guided Vehicle) - Førerløst kjøretøy som følger forhåndsbestemte ruter.
+AMR (Autonomous Mobile Robot) - Selvkjørende robot som navigerer og tilpasser ruten etter omgivelsene.
+AS/RS - Automatiserte systemer for lagring og henting av varer.
+Robotisering - Bruk av roboter til å utføre arbeidsoppgaver.
+
+Enhetslast (Unit Load) - Flere varer samlet i én standardisert lasteenhet, for eksempel på en pall eller i en container.
+Materialflyt - Bevegelsen av materialer gjennom produksjon, lager og transport.
+Interntransport - Transport av varer og materialer internt i en bedrift.
+Plukk - Å hente ut bestemte varer fra lager for å klargjøre en ordre.
+Standardisering - Å bruke like løsninger og størrelser slik at håndtering og transport blir enklere.
+
+Transportlogistikk - Planlegging, gjennomføring og styring av vareflyt fra ett sted til et annet.
+Transportmengde - Den totale mengden gods som transporteres.
+Transportarbeid - Transportmengde multiplisert med transportavstand, vanligvis målt i tonnkilometer.
+Distribusjon - Transport fra lager eller terminal til kunde, ofte med mange stopp.
+Line haul - Transport mellom sentrale knutepunkter, ofte med konsoliderte godsmengder.
+Long haul - Transport over lange avstander, ofte med store volumer.
+Kabotasje - Når en utenlandsk transportør utfører innenlandsk transport i et annet land.
+Transportør - Bedrift som utfører selve transporten av varer.
+Speditør - Aktør som organiserer og koordinerer transport på vegne av vareeieren.
+Vareeier - Den som eier varene som skal transporteres.
+3PL (Third Party Logistics) - Når en ekstern aktør utfører logistikkoppgaver for en bedrift.
+Leveringspålitelighet - Hvor godt en transportør klarer å levere til avtalt tid.
+Frekvens - Hvor ofte transportavganger eller leveranser skjer.
+Robusthet - Evnen et transportsystem har til å tåle forstyrrelser uten at funksjonen svikter.
+Resiliens - Evnen til å hente seg inn igjen og tilpasse seg etter en forstyrrelse.
+Generaliserte transportkostnader - Den samlede belastningen ved transport, inkludert både økonomiske kostnader og tidsbruk.
+Multimodal transport - En transportkjede der minst to ulike transportformer brukes.
+Intermodal transport - Multimodal transport der godset fraktes i samme lastebærer gjennom transportkjeden, uten direkte håndtering av selve godset ved bytte av transportform.
+Incoterms - Standardiserte internasjonale leveringsvilkår som fordeler ansvar, risiko og kostnader mellom kjøper og selger.
+EXW (Ex Works) - Selger stiller varen til disposisjon hos seg, og kjøper har hovedansvaret for transporten.
+DAP (Delivered at Place) - Selger har ansvar for å frakte varen fram til avtalt bestemmelsessted.
+
+UFF-prinsippet - Strategi for å redusere utslipp fra transport: Unngå transportbehov, Flytte transport til mer energieffektive transportformer og Forbedre eksisterende transport.
+Energibærere - Energikilder som brukes til å drive transportmidler, for eksempel strøm, hydrogen og biogass.
+Sirkulær økonomi - Et system der ressurser og produkter brukes lengst mulig, slik at avfall og ressursbruk reduseres.
+Sirkulær logistikk - Logistikk som legger til rette for retur, ombruk, reparasjon og gjenvinning.
+Ombruk - Å bruke et produkt på nytt til samme eller et annet formål.
+Gjenbruk - Å bruke en vare eller ressurs på nytt i stedet for å kaste den.
+Materialgjenvinning - Å bearbeide avfall slik at materialene kan brukes i nye produkter.
+Livsløpsperspektiv - Å vurdere miljøpåvirkningen til et produkt gjennom hele livsløpet.
+Bærekraftsrapportering - Rapportering av virksomhetens påvirkning på miljø, samfunn og økonomi.
+Interessenter - Personer eller grupper som påvirker eller blir påvirket av virksomheten.
+
+Organisasjonsteori - Teorier og begreper som brukes til å forstå hvordan organisasjoner er bygget opp og fungerer.
+Scientific Management - Ledelsesteori som vektlegger effektivitet, arbeidsdeling og standardisering av arbeidsoppgaver.
+Arbeidsdeling - Å dele arbeid opp i mindre oppgaver som utføres av ulike personer.
+Spesialisering - Når ansatte får ansvar for bestemte oppgaver og utvikler særskilt kompetanse.
+Organisasjonsstruktur - Hvordan ansvar, oppgaver, myndighet og roller er fordelt i en organisasjon.
+Organisasjonskultur - Felles normer, verdier og tradisjoner som utvikler seg i en organisasjon.
+Formell organisasjon - Den offisielle strukturen med bestemte roller, regler og ansvarsområder.
+Uformell organisasjon - De sosiale relasjonene, normene og gruppene som oppstår mellom ansatte.
+Medvirkning - At ansatte får mulighet til å påvirke beslutninger og endringer som angår arbeidet deres.
+Endringsledelse - Å planlegge og gjennomføre endringer i en organisasjon.
+Endringsmotstand - Motvilje eller motstand mot endringer, for eksempel på grunn av usikkerhet eller frykt for tap.
+Multiskilling - At ansatte lærer flere arbeidsoppgaver og får bredere kompetanse.
+
+B2B (Business-to-Business) - Handel mellom bedrifter.
+B2C (Business-to-Consumer) - Handel mellom en bedrift og privatkunder.
+Verdikjede - Alle aktivitetene som bidrar til å skape og levere verdi til kunden.
+Produktvarianter - Ulike utgaver av et produkt, for eksempel ulike størrelser eller farger.
+Sesongvariasjon - Endringer i etterspørselen som følger bestemte årstider eller perioder.
+Etterspørselsvekst - Når kundenes behov for eller kjøp av et produkt øker.
+Kundetilpasning - Å tilpasse produkter eller tjenester etter kundens ønsker.
+Outsourcing - Når en bedrift setter ut oppgaver til en ekstern leverandør.
+Kjernevirksomhet - Aktivitetene som er mest sentrale for bedriftens formål og konkurranseevne.

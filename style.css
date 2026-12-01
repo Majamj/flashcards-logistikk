@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #c2e5f6;
+    color: #171f5a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 45px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: #150b66;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.progress-section {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #127de1;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 7px;
+    background: #d2d2e9;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+#progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #1a03e8;
+    transition: width 0.3s;
+}
+
+.flashcard {
+    background: white;
+    min-height: 280px;
+    border-radius: 20px;
+    padding: 40px 25px;
+    box-shadow: 0 8px 30px #53364b15;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+#card-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a8e3fa;
+}
+
+#card-content {
+    font-size: 27px;
+    line-height: 1.4;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 25px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+#flip-button {
+    background: hsl(238, 95%, 31%);
+    color: white;
+    min-width: 190px;
+}
+
+.answer-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.answer-buttons button {
+    flex: 1;
+    padding: 16px;
+}
+
+#wrong-button {
+    background: #7359f5;
+    color: #ffffff;
+}
+
+#correct-button {
+    background: #058f7d;
+    color: #ffffff;
+}
+
+#remaining {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #154ae9;
+}
+
+@media (max-width: 480px) {
+    #card-content {
+        font-size: 22px;
+    }
+}
